@@ -146,3 +146,16 @@ npm run lint
 ## Security
 
 Keep database passwords, JWT secrets, and Razorpay credentials in local environment files. The repository ignores `.env` files and should not contain production credentials.
+
+## AI-Assisted Development
+
+AI assistance was used in this project to help with:
+
+- Designing and implementing the React and Vite frontend
+- Building the Node.js, Express, and MySQL backend
+- Implementing JWT authentication and role-based admin access
+- Creating event discovery, filtering, booking, and cancellation flows
+- Integrating Razorpay payment order creation and payment verification
+- Developing booking and refund handling for paid and free events
+- Adding backend tests for event bookings and Razorpay orders
+- Structuring the project, environment setup, and README documentation
